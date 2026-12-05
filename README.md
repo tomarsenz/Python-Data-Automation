@@ -1,4 +1,4 @@
-# CSV & Excel Data Cleanup Automation (Python)
+# Python - Data - Automation
 
 **One-page demo** — messy order files in, clean files out, with a reject log.
 
@@ -31,8 +31,8 @@ This public sample shows how I handle **data entry rules**, **cleanup**, and **P
 
 ```bash
 # clone
-git clone https://github.com/tomarsenz/csv-data-cleanup-automation.git
-cd csv-data-cleanup-automation
+git clone https://github.com/tomarsenz/Python-Data-Automation.git
+cd Python-Data-Automation
 
 # run the three demos
 python scripts/01_validate_cleanup.py
