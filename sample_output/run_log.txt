@@ -1,0 +1,7 @@
+input=messy_orders.csv
+rows_read=10
+rows_clean=5
+rows_rejected=5
+clean_file=orders_clean.csv
+reject_file=orders_rejected.csv
+re_run_safe=yes (outputs replaced)

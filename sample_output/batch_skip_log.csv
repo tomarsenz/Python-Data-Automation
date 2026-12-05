@@ -1,0 +1,3 @@
+file,reason
+day3_bad.csv,"columns do not match expected (wrong_col_a,wrong_col_b)"
+readme_skip.txt,not a CSV

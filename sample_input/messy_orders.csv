@@ -1,0 +1,11 @@
+order_id,customer_name,email,order_date,amount,status,notes
+1001,  jane doe  ,Jane.Doe@Example.COM,01/15/2026,120.50,Complete,
+1002,John Smith,john@example.com,2026-01-16,45.00,pending,rush
+1001,Jane Doe,jane.doe@example.com,15-01-2026,120.50,complete,duplicate row
+1003,,bad-email,2026-01-17,30.00,Complete,missing name
+1004,Amy Lee,amy@example.com,2026-01-18,-10.00,Complete,negative amount
+1005,Bob Ray,bob@example.com,2026-01-19,75.25,COMPLETE,
+1006,Chris Ng,chris@example.com,not-a-date,50.00,pending,
+1007,Dana Wu,dana@example.com,2026-01-20,,Complete,blank amount
+1008,Eve Park,eve@example.com,2026-01-21,99.99,shipped,ok
+1009,  FRANK  OAK ,frank@example.com,2026-01-22,200.00,Complete,

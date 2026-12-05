@@ -1,0 +1,6 @@
+order_id,customer_name,email,order_date,amount,status
+1001,Jane Doe,jane.doe@example.com,2026-01-15,120.50,complete
+1002,John Smith,john@example.com,2026-01-16,45.00,pending
+1005,Bob Ray,bob@example.com,2026-01-19,75.25,complete
+1008,Eve Park,eve@example.com,2026-01-21,99.99,shipped
+1009,Frank Oak,frank@example.com,2026-01-22,200.00,complete

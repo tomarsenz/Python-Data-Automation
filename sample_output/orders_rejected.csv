@@ -1,0 +1,6 @@
+order_id,customer_name,email,order_date,amount,status,reject_reason
+1001,Jane Doe,jane.doe@example.com,2026-01-15,120.50,complete,duplicate order_id
+1003,,bad-email,2026-01-17,30.00,Complete,missing customer_name
+1004,Amy Lee,amy@example.com,2026-01-18,-10.00,Complete,invalid amount
+1006,Chris Ng,chris@example.com,not-a-date,50.00,pending,invalid order_date
+1007,Dana Wu,dana@example.com,2026-01-20,,Complete,invalid amount
