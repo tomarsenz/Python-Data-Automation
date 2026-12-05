@@ -31,7 +31,7 @@ This public sample shows how I handle **data entry rules**, **cleanup**, and **P
 
 ```bash
 # clone
-git clone https://github.com/YOUR_USER/csv-data-cleanup-automation.git
+git clone https://github.com/tomarsenz/csv-data-cleanup-automation.git
 cd csv-data-cleanup-automation
 
 # run the three demos
